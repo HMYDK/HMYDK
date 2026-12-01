@@ -8,7 +8,7 @@
   "website": "https://github.com/HMYDK",
   "avatar": "https://avatars.githubusercontent.com/u/27269137?s=240&u=5a7c9da77e4f4abb5c18fc8a78f1c6080dd594e1&v=4",
   "createdAt": "2017-04-11T06:22:33Z",
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-01",
   "totals": {
     "stars": 84,
     "forks": 30,
@@ -1863,6 +1863,11 @@
         "date": "2026-11-30",
         "count": 0,
         "weekday": 1
+      },
+      {
+        "date": "2026-12-01",
+        "count": 0,
+        "weekday": 2
       }
     ]
   },
@@ -2087,6 +2092,10 @@
   "languageTotalBytes": 3609687,
   "topics": [
     {
+      "name": "jetbrains-plugin",
+      "count": 2
+    },
+    {
       "name": "deepseek-harness",
       "count": 2
     },
@@ -2096,10 +2105,6 @@
     },
     {
       "name": "dsh-plugin",
-      "count": 2
-    },
-    {
-      "name": "jetbrains-plugin",
       "count": 2
     },
     {
@@ -2153,7 +2158,7 @@
       "forks": 29,
       "language": "Java",
       "languageColor": "#b07219",
-      "pushedAt": "2026-11-21T11:58:53Z",
+      "pushedAt": "2026-12-01T19:08:55Z",
       "topics": [
         "jetbrains-plugin"
       ]
@@ -2188,7 +2193,7 @@
       "forks": 0,
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "pushedAt": "2026-11-29T11:51:17Z",
+      "pushedAt": "2026-11-30T13:29:42Z",
       "topics": []
     },
     {
@@ -2264,6 +2269,30 @@
     }
   ],
   "events": [
+    {
+      "kind": "labeled",
+      "message": "labeled an issue in AIGitCommit",
+      "link": "https://github.com/HMYDK/AIGitCommit/issues/115",
+      "at": "2026-12-01T19:09:21.000Z"
+    },
+    {
+      "kind": "commented",
+      "message": "commented on an issue in AIGitCommit",
+      "link": "https://github.com/HMYDK/AIGitCommit/issues/115#issuecomment-7322280881",
+      "at": "2026-12-01T19:09:11.000Z"
+    },
+    {
+      "kind": "contributed",
+      "message": "contributed to HMYDK/AIGitCommit",
+      "link": "https://github.com/HMYDK/AIGitCommit/pull/116",
+      "at": "2026-12-01T19:08:54.000Z"
+    },
+    {
+      "kind": "contributed",
+      "message": "contributed to HMYDK/AIGitCommit",
+      "link": "https://github.com/HMYDK/AIGitCommit/pull/116",
+      "at": "2026-12-01T19:03:58.000Z"
+    },
     {
       "kind": "pushed",
       "message": "pushed ai-native-sdlc-dsh",
@@ -2371,24 +2400,6 @@
       "message": "commented on an issue in AIGitCommit",
       "link": "https://github.com/HMYDK/AIGitCommit/issues/82#issuecomment-7061353024",
       "at": "2026-11-21T10:36:36.000Z"
-    },
-    {
-      "kind": "closed",
-      "message": "closed an issue in AIGitCommit",
-      "link": "https://github.com/HMYDK/AIGitCommit/issues/82",
-      "at": "2026-11-21T10:36:38.000Z"
-    },
-    {
-      "kind": "pushed",
-      "message": "pushed ai-native-sdlc-dsh",
-      "link": "https://github.com/HMYDK/ai-native-sdlc-dsh/compare/414ea6fe93...8952d7b233",
-      "at": "2026-11-21T04:27:40.000Z"
-    },
-    {
-      "kind": "pushed",
-      "message": "pushed ai-native-sdlc-dsh",
-      "link": "https://github.com/HMYDK/ai-native-sdlc-dsh/compare/ef2a7f2b6e...414ea6fe93",
-      "at": "2026-11-21T04:03:26.000Z"
     }
   ]
 }

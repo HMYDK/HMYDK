@@ -4,11 +4,11 @@
 -->
 
 <p align="center">
-<a href="https://raw.githubusercontent.com/HMYDK/HMYDK/main/assets/hero-light.svg?v=c9520dd6ea" title="open the full-size card">
+<a href="https://raw.githubusercontent.com/HMYDK/HMYDK/main/assets/hero-light.svg?v=3781be967d" title="open the full-size card">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HMYDK/HMYDK/main/assets/hero-dark.svg?v=c9520dd6ea">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HMYDK/HMYDK/main/assets/hero-light.svg?v=c9520dd6ea">
-  <img src="https://raw.githubusercontent.com/HMYDK/HMYDK/main/assets/hero-light.svg?v=c9520dd6ea" alt="HMYDK — terminal boot banner" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HMYDK/HMYDK/main/assets/hero-dark.svg?v=3781be967d">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HMYDK/HMYDK/main/assets/hero-light.svg?v=3781be967d">
+  <img src="https://raw.githubusercontent.com/HMYDK/HMYDK/main/assets/hero-light.svg?v=3781be967d" alt="HMYDK — terminal boot banner" width="100%">
 </picture>
 </a>
 </p>
@@ -23,18 +23,18 @@
 ### `$ ls ~/projects --starred`
 
 <!-- AUTOGEN:projects -->
-- [`AIGitCommit`](https://github.com/HMYDK/AIGitCommit) — **83★** · 29 forks · Java · pushed 2026-11 — JetBrains plugin that writes your commit messages from the diff. The one people actually use.
+- [`AIGitCommit`](https://github.com/HMYDK/AIGitCommit) — **83★** · 29 forks · Java · pushed 2026-12 — JetBrains plugin that writes your commit messages from the diff. The one people actually use.
 - [`dsh-notify`](https://github.com/HMYDK/dsh-notify) — **1★** · 0 forks · JavaScript · pushed 2026-11 — Desktop notifications for DeepSeek Harness: turn-complete and approval-requested alerts.
 <!-- /AUTOGEN:projects -->
 
 ### `$ fastfetch --live`
 
 <p align="center">
-<a href="https://raw.githubusercontent.com/HMYDK/HMYDK/main/assets/telemetry-light.svg?v=c9520dd6ea" title="open the full-size card">
+<a href="https://raw.githubusercontent.com/HMYDK/HMYDK/main/assets/telemetry-light.svg?v=3781be967d" title="open the full-size card">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HMYDK/HMYDK/main/assets/telemetry-dark.svg?v=c9520dd6ea">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HMYDK/HMYDK/main/assets/telemetry-light.svg?v=c9520dd6ea">
-  <img src="https://raw.githubusercontent.com/HMYDK/HMYDK/main/assets/telemetry-light.svg?v=c9520dd6ea" alt="HMYDK contribution telemetry" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HMYDK/HMYDK/main/assets/telemetry-dark.svg?v=3781be967d">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HMYDK/HMYDK/main/assets/telemetry-light.svg?v=3781be967d">
+  <img src="https://raw.githubusercontent.com/HMYDK/HMYDK/main/assets/telemetry-light.svg?v=3781be967d" alt="HMYDK contribution telemetry" width="100%">
 </picture>
 </a>
 </p>
@@ -42,11 +42,11 @@
 ### `$ cloc .`
 
 <p align="center">
-<a href="https://raw.githubusercontent.com/HMYDK/HMYDK/main/assets/languages-light.svg?v=c9520dd6ea" title="open the full-size card">
+<a href="https://raw.githubusercontent.com/HMYDK/HMYDK/main/assets/languages-light.svg?v=3781be967d" title="open the full-size card">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HMYDK/HMYDK/main/assets/languages-dark.svg?v=c9520dd6ea">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HMYDK/HMYDK/main/assets/languages-light.svg?v=c9520dd6ea">
-  <img src="https://raw.githubusercontent.com/HMYDK/HMYDK/main/assets/languages-light.svg?v=c9520dd6ea" alt="HMYDK language fingerprint" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HMYDK/HMYDK/main/assets/languages-dark.svg?v=3781be967d">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HMYDK/HMYDK/main/assets/languages-light.svg?v=3781be967d">
+  <img src="https://raw.githubusercontent.com/HMYDK/HMYDK/main/assets/languages-light.svg?v=3781be967d" alt="HMYDK language fingerprint" width="100%">
 </picture>
 </a>
 </p>
@@ -56,12 +56,12 @@
 <!-- AUTOGEN:timeline -->
 <pre>
 # recent public activity · UTC
+2026-12-01 19:09  <a href="https://github.com/HMYDK/AIGitCommit/issues/115">labeled an issue in AIGitCommit</a>
+2026-12-01 19:09  <a href="https://github.com/HMYDK/AIGitCommit/issues/115#issuecomment-7322280881">commented on an issue in AIGitCommit</a>
+2026-12-01 19:08  <a href="https://github.com/HMYDK/AIGitCommit/pull/116">contributed to HMYDK/AIGitCommit</a>
 2026-11-21 11:58  <a href="https://github.com/HMYDK/AIGitCommit/compare/e72010a275...d3e2a40ef3">pushed AIGitCommit</a>
 2026-11-21 11:58  <a href="https://github.com/HMYDK/AIGitCommit/pull/114">contributed to HMYDK/AIGitCommit</a>
 2026-11-21 10:36  <a href="https://github.com/HMYDK/AIGitCommit/issues/103">closed an issue in AIGitCommit</a>
-2026-11-21 10:36  <a href="https://github.com/HMYDK/AIGitCommit/issues/103#issuecomment-7061356929">commented on an issue in AIGitCommit</a>
-2026-11-21 10:36  <a href="https://github.com/HMYDK/AIGitCommit/issues/101">closed an issue in AIGitCommit</a>
-2026-11-21 10:36  <a href="https://github.com/HMYDK/AIGitCommit/issues/101#issuecomment-7061356355">commented on an issue in AIGitCommit</a>
 </pre>
 <!-- /AUTOGEN:timeline -->
 
@@ -79,7 +79,7 @@ No third-party stat cards, no trackers — rebuilt daily by GitHub Actions.
 
 <p align="center">
   <sub>
-    compiled 2026-11-30 ·
+    compiled 2026-12-01 ·
     <a href="https://github.com/HMYDK/HMYDK">source</a> ·
     open an issue on any repo if you want to talk
   </sub>
