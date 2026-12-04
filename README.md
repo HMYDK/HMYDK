@@ -4,11 +4,11 @@
 -->
 
 <p align="center">
-<a href="https://raw.githubusercontent.com/HMYDK/HMYDK/main/assets/hero-light.svg?v=b157c05a98" title="open the full-size card">
+<a href="https://raw.githubusercontent.com/HMYDK/HMYDK/main/assets/hero-light.svg?v=272d985244" title="open the full-size card">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HMYDK/HMYDK/main/assets/hero-dark.svg?v=b157c05a98">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HMYDK/HMYDK/main/assets/hero-light.svg?v=b157c05a98">
-  <img src="https://raw.githubusercontent.com/HMYDK/HMYDK/main/assets/hero-light.svg?v=b157c05a98" alt="HMYDK — terminal boot banner" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HMYDK/HMYDK/main/assets/hero-dark.svg?v=272d985244">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HMYDK/HMYDK/main/assets/hero-light.svg?v=272d985244">
+  <img src="https://raw.githubusercontent.com/HMYDK/HMYDK/main/assets/hero-light.svg?v=272d985244" alt="HMYDK — terminal boot banner" width="100%">
 </picture>
 </a>
 </p>
@@ -30,11 +30,11 @@
 ### `$ fastfetch --live`
 
 <p align="center">
-<a href="https://raw.githubusercontent.com/HMYDK/HMYDK/main/assets/telemetry-light.svg?v=b157c05a98" title="open the full-size card">
+<a href="https://raw.githubusercontent.com/HMYDK/HMYDK/main/assets/telemetry-light.svg?v=272d985244" title="open the full-size card">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HMYDK/HMYDK/main/assets/telemetry-dark.svg?v=b157c05a98">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HMYDK/HMYDK/main/assets/telemetry-light.svg?v=b157c05a98">
-  <img src="https://raw.githubusercontent.com/HMYDK/HMYDK/main/assets/telemetry-light.svg?v=b157c05a98" alt="HMYDK contribution telemetry" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HMYDK/HMYDK/main/assets/telemetry-dark.svg?v=272d985244">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HMYDK/HMYDK/main/assets/telemetry-light.svg?v=272d985244">
+  <img src="https://raw.githubusercontent.com/HMYDK/HMYDK/main/assets/telemetry-light.svg?v=272d985244" alt="HMYDK contribution telemetry" width="100%">
 </picture>
 </a>
 </p>
@@ -42,11 +42,11 @@
 ### `$ cloc .`
 
 <p align="center">
-<a href="https://raw.githubusercontent.com/HMYDK/HMYDK/main/assets/languages-light.svg?v=b157c05a98" title="open the full-size card">
+<a href="https://raw.githubusercontent.com/HMYDK/HMYDK/main/assets/languages-light.svg?v=272d985244" title="open the full-size card">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HMYDK/HMYDK/main/assets/languages-dark.svg?v=b157c05a98">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HMYDK/HMYDK/main/assets/languages-light.svg?v=b157c05a98">
-  <img src="https://raw.githubusercontent.com/HMYDK/HMYDK/main/assets/languages-light.svg?v=b157c05a98" alt="HMYDK language fingerprint" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HMYDK/HMYDK/main/assets/languages-dark.svg?v=272d985244">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HMYDK/HMYDK/main/assets/languages-light.svg?v=272d985244">
+  <img src="https://raw.githubusercontent.com/HMYDK/HMYDK/main/assets/languages-light.svg?v=272d985244" alt="HMYDK language fingerprint" width="100%">
 </picture>
 </a>
 </p>
@@ -56,12 +56,12 @@
 <!-- AUTOGEN:timeline -->
 <pre>
 # recent public activity · UTC
+2026-12-03 14:06  <a href="https://github.com/cursor/plugins">starred cursor/plugins</a>
+2026-12-03 07:23  <a href="https://github.com/stablyai/orca">starred stablyai/orca</a>
 2026-12-01 19:09  <a href="https://github.com/HMYDK/AIGitCommit/issues/115">labeled an issue in AIGitCommit</a>
 2026-12-01 19:09  <a href="https://github.com/HMYDK/AIGitCommit/issues/115#issuecomment-7322280881">commented on an issue in AIGitCommit</a>
 2026-12-01 19:08  <a href="https://github.com/HMYDK/AIGitCommit/compare/d3e2a40ef3...09984d1561">pushed AIGitCommit</a>
 2026-12-01 19:08  <a href="https://github.com/HMYDK/AIGitCommit/pull/116">contributed to HMYDK/AIGitCommit</a>
-2026-11-21 11:58  <a href="https://github.com/HMYDK/AIGitCommit/compare/e72010a275...d3e2a40ef3">pushed AIGitCommit</a>
-2026-11-21 11:58  <a href="https://github.com/HMYDK/AIGitCommit/pull/114">contributed to HMYDK/AIGitCommit</a>
 </pre>
 <!-- /AUTOGEN:timeline -->
 
@@ -79,7 +79,7 @@ No third-party stat cards, no trackers — rebuilt daily by GitHub Actions.
 
 <p align="center">
   <sub>
-    compiled 2026-12-03 ·
+    compiled 2026-12-04 ·
     <a href="https://github.com/HMYDK/HMYDK">source</a> ·
     open an issue on any repo if you want to talk
   </sub>
