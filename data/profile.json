@@ -8,7 +8,7 @@
   "website": "https://github.com/HMYDK",
   "avatar": "https://avatars.githubusercontent.com/u/27269137?s=240&u=5a7c9da77e4f4abb5c18fc8a78f1c6080dd594e1&v=4",
   "createdAt": "2017-04-11T06:22:33Z",
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-06",
   "totals": {
     "stars": 84,
     "forks": 30,
@@ -24,7 +24,7 @@
     "topRepo": "AIGitCommit"
   },
   "calendar": {
-    "totalYear": 1062,
+    "totalYear": 1058,
     "maxDay": {
       "date": "2026-11-12",
       "count": 69,
@@ -32,43 +32,8 @@
     },
     "currentStreak": 2,
     "longestStreak": 26,
-    "activeDays": 206,
+    "activeDays": 205,
     "days": [
-      {
-        "date": "2025-11-30",
-        "count": 0,
-        "weekday": 0
-      },
-      {
-        "date": "2025-12-01",
-        "count": 0,
-        "weekday": 1
-      },
-      {
-        "date": "2025-12-02",
-        "count": 0,
-        "weekday": 2
-      },
-      {
-        "date": "2025-12-03",
-        "count": 4,
-        "weekday": 3
-      },
-      {
-        "date": "2025-12-04",
-        "count": 0,
-        "weekday": 4
-      },
-      {
-        "date": "2025-12-05",
-        "count": 0,
-        "weekday": 5
-      },
-      {
-        "date": "2025-12-06",
-        "count": 0,
-        "weekday": 6
-      },
       {
         "date": "2025-12-07",
         "count": 2,
@@ -1888,6 +1853,11 @@
         "date": "2026-12-05",
         "count": 2,
         "weekday": 6
+      },
+      {
+        "date": "2026-12-06",
+        "count": 0,
+        "weekday": 0
       }
     ]
   },
@@ -1938,7 +1908,7 @@
     },
     {
       "month": "Dec",
-      "count": 38
+      "count": 34
     }
   ],
   "weekday": [
@@ -1956,7 +1926,7 @@
     },
     {
       "day": "Wed",
-      "count": 170
+      "count": 166
     },
     {
       "day": "Thu",
@@ -2213,7 +2183,7 @@
       "forks": 0,
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "pushedAt": "2026-12-04T04:10:22Z",
+      "pushedAt": "2026-12-05T11:51:16Z",
       "topics": []
     },
     {
