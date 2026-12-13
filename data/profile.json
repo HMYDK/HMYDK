@@ -8,7 +8,7 @@
   "website": "https://github.com/HMYDK",
   "avatar": "https://avatars.githubusercontent.com/u/27269137?s=240&u=5a7c9da77e4f4abb5c18fc8a78f1c6080dd594e1&v=4",
   "createdAt": "2017-04-11T06:22:33Z",
-  "updatedAt": "2026-12-12",
+  "updatedAt": "2026-12-13",
   "totals": {
     "stars": 84,
     "forks": 31,
@@ -24,7 +24,7 @@
     "topRepo": "AIGitCommit"
   },
   "calendar": {
-    "totalYear": 1058,
+    "totalYear": 1048,
     "maxDay": {
       "date": "2026-11-12",
       "count": 69,
@@ -32,43 +32,8 @@
     },
     "currentStreak": 0,
     "longestStreak": 26,
-    "activeDays": 205,
+    "activeDays": 201,
     "days": [
-      {
-        "date": "2025-12-07",
-        "count": 2,
-        "weekday": 0
-      },
-      {
-        "date": "2025-12-08",
-        "count": 5,
-        "weekday": 1
-      },
-      {
-        "date": "2025-12-09",
-        "count": 1,
-        "weekday": 2
-      },
-      {
-        "date": "2025-12-10",
-        "count": 0,
-        "weekday": 3
-      },
-      {
-        "date": "2025-12-11",
-        "count": 0,
-        "weekday": 4
-      },
-      {
-        "date": "2025-12-12",
-        "count": 2,
-        "weekday": 5
-      },
-      {
-        "date": "2025-12-13",
-        "count": 0,
-        "weekday": 6
-      },
       {
         "date": "2025-12-14",
         "count": 2,
@@ -1888,6 +1853,11 @@
         "date": "2026-12-12",
         "count": 0,
         "weekday": 6
+      },
+      {
+        "date": "2026-12-13",
+        "count": 0,
+        "weekday": 0
       }
     ]
   },
@@ -1938,21 +1908,21 @@
     },
     {
       "month": "Dec",
-      "count": 34
+      "count": 24
     }
   ],
   "weekday": [
     {
       "day": "Sun",
-      "count": 123
+      "count": 121
     },
     {
       "day": "Mon",
-      "count": 113
+      "count": 108
     },
     {
       "day": "Tue",
-      "count": 104
+      "count": 103
     },
     {
       "day": "Wed",
@@ -1964,7 +1934,7 @@
     },
     {
       "day": "Fri",
-      "count": 154
+      "count": 152
     },
     {
       "day": "Sat",
@@ -2213,7 +2183,7 @@
       "forks": 0,
       "language": "JavaScript",
       "languageColor": "#f1e05a",
-      "pushedAt": "2026-12-11T19:25:09Z",
+      "pushedAt": "2026-12-12T18:02:12Z",
       "topics": []
     },
     {
